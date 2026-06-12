@@ -1,0 +1,17 @@
+.gradle/
+.gradle-local/
+.idea/
+build/
+*.iml
+apotek.sql
+apotek and/.gradle-local/
+.gradle-local/
+build/
+.idea/
+*.iml
+*and/.gradle-local/
+*and/build/
+*and/.idea/
+*and/.gradle-local/
+*and/build/
+*and/.idea/

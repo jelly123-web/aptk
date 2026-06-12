@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/pharmacy_bg" />
+        </shape>
+    </item>
+    <item
+        android:gravity="top|end"
+        android:right="-60dp"
+        android:top="-72dp">
+        <shape android:shape="oval">
+            <size
+                android:width="260dp"
+                android:height="260dp" />
+            <solid android:color="@color/pharmacy_decor_one" />
+        </shape>
+    </item>
+    <item
+        android:gravity="bottom|start"
+        android:bottom="-96dp"
+        android:left="-72dp">
+        <shape android:shape="oval">
+            <size
+                android:width="260dp"
+                android:height="260dp" />
+            <solid android:color="@color/pharmacy_decor_two" />
+        </shape>
+    </item>
+</layer-list>
